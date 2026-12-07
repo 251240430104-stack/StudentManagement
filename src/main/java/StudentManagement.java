@@ -10,7 +10,7 @@ public class StudentManagement {
 
     public static void main(String[] args) {
 
-        String studentName = "Arun";
+        String studentName = "Priya";
         int registerNumber = 101;
         int marks = 75;
 
